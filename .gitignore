@@ -1,0 +1,41 @@
+# ============================================
+# Datasets & Audio outputs (LARGE - regenerate on new machine)
+# ============================================
+dataset/
+test_output/
+verification_output/
+diarization_output/
+demucs_diarization_output/
+
+# ============================================
+# Ray temporary/spill data
+# ============================================
+ray_spill/
+
+# ============================================
+# Python cache
+# ============================================
+__pycache__/
+*.pyc
+*.pyo
+
+# ============================================
+# Results (re-generate on new machine)
+# ============================================
+final_analysis_results.jsonl
+final_analysis_batch_8.jsonl
+instrument_analysis_output.jsonl
+instrument_reports*/
+
+# ============================================
+# Temp files from tests
+# ============================================
+temp_short.wav
+
+# ============================================
+# OS / IDE
+# ============================================
+.DS_Store
+.vscode/
+*.swp
+*.swo
